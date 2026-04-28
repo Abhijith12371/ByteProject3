@@ -1,0 +1,2693 @@
+[
+  {
+    "name": "ABDUL WAJID",
+    "categories": {
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "GOOD IN DRAWING AND DOING WELL"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "GOOD IN COLOURING"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "B RAHUL",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 93,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,TELUGU&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RELAXING GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN THE CLASS "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "VERY ACTIVE IN THE CLASS. SHOWING INTEREST TO LEARN "
+          },
+          {
+            "week": 2,
+            "score": 65,
+            "feedback": "SHOWING VARIATION IN COLOURING"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "B JANATH",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 58,
+            "feedback": "SHOWED AVERAGE CONSISTENCY IN ALL SUBJECTS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN RELAXING GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEED MORE CONCENTRATION IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD, NEED TO IMPROVE"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "C RAKESH",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 96,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,TELUGU&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "ACTIVITY RECREATION GOOD"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "TAKING FRIENDS HELP IN TYPING"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD AND TAKING HIS FRIENDS HELP"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "CAN IMPROVE NEED TO DO HARDWORK"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "D JAHEER AHMED",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 88,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "GOOD IN RUNNING "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEED TO CONCENTRATE MORE ON HIS WORK"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "GOOD IN COLOURING"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "GADDAPOGU SHAYLAK",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 87,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENC,TELUGU&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NORMAL PARTICIPATION IN GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "TRYING TO FIND NEW THINGS ON KEYBOARD"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD NEED TO SPEED UP HIS WORK"
+          },
+          {
+            "week": 2,
+            "score": 25,
+            "feedback": "NEUTRAL PATICIPATION IN THE CLASS"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "GV SHANKAR PRANAY",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 69,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "GOOD IN GIVING ANSWERS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": 25,
+            "feedback": "NEUTRAL PATICIPATION IN THE CLASS"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "K BHARATH",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 98,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,TELUGU,HINDI&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 100,
+            "feedback": "VERY GOOD IN RUNNING"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEUTRAL INTEREST"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "GOOD IN DRAWING AND DOING WELL"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SYED ISMAIL PEER KHADRI",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,HINDI&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN KABBADI ACTIVITY SKILL"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "JUST EXPLORING BUT NOT  SHOWING  INTERST"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "GOOD IN DRAWING AND DOING WELL"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "ACTIVE  PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "KATIKA AYAAN ZISHAN",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 61,
+            "feedback": "SHOWED AVERAGE CONSISTENCY IN ALL SUBJECTS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN THE CLASS "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "TAKING TEACHERS HELP TRYING TO COMPLETE HER WORK"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "NEED MORTIVATION CAN IMPROVE"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "MUPPAASANI SUSHANTH",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 95,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,TELUGU&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "ACTIVITY SKILLS GOOD"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD NEED TO CONCENTRATE"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "CAN IMPROVE NEED TO DO HARDWORK"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "NAGAPURI RYAN PRAKASH",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 67,
+            "feedback": "SHOWED CONSISTENCY IN MATHS&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 100,
+            "feedback": "VERY GOOD IN RUNNING"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "VERY ACTIVE IN THE CLASS SHOWING MORE INTEREST IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "SHOWING INTEREST IN COLOURING"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "GOOD IN COLOURING"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "PINJARI MOHAMMED SALMAN",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "SHOWEDCONSISTENCY IN MATHS& AVERAGE IMPROVEMENT IN ALL SUBJECTS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "NOT  INTERESTED IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "POLDASARI ISRAEL",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 71,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RELAXING GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD BUT NEED TO CONCENTRATE"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "NEED TO CONCENTRATE"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "REPALLE RUFUS",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 74,
+            "feedback": "SHOWED AVERAGE CONSISTENCY IN ALL SUBJECTS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "VERY GOOD IN RUNNING "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "SHOWING GOOD  INTEREST NEED MORE FOCUS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "GOOD IN DRAWING AND DOING WELL"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "GOOD IN COLOURING"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SAPPOGU MANURAJU",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 61,
+            "feedback": "SHOWED CONSISTENCY IN SCIENCE&AVERAGE IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEED TO CONCENTRATE MORE ON HIS WORK"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": " ACTIVE PARTICIPATION IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "NEED TO CONCENTRATE"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SHAIK AIMAAN",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 87,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 100,
+            "feedback": "VERY GOOD IN CRICKET"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN THE CLASS "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD STILL HE CAN IMPROVE "
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SHAIK DANISH",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 63,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,ENGLISH&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "JUST ATTENDING THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "NEED TO CONCENTRATE MORE ON HIS WORK"
+          },
+          {
+            "week": 2,
+            "score": 25,
+            "feedback": "NOT INTERESTED IN CLASS"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SHAIK MUDDASSIR AHMED",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 89,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,HINDI&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "DEPENDING ON FRIENDS TO COMPLETE HIS TASK"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "TAKING TEACHERS HELP TRYING TO DO BETTER"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "TAKING FRIENDS HELP TO COMPLETE THE WORK"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SHAIK MOHAMMED AYYUB",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 79,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENC,HINDI&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 65,
+            "feedback": "ACTIVE PARTICIPATION IN RELAXING GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "ACTIVE  PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "S MUHAFIZ",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 57,
+            "feedback": "SHOWED  CONSISTENCY IN SCIENCE&AVERAGE IMPROVEMENTIN ALL SUBJECTS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEED MORE CONCENTRATION IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "HE HAS DRAWING TALENT NEED TO CONCENTRATE"
+          },
+          {
+            "week": 2,
+            "score": 25,
+            "feedback": "NOT INTERESTED IN CLASS"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SHAIK SHAH FAISAL",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 79,
+            "feedback": "SHOWED  CONSISTENCY IN SCIENCE&AVERAGE IMPROVEMENTIN ALL SUBJECTS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN CRICKET"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "VERY ACTIVE IN THE CLASS GIVING ANSWERS VERY WELL"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "DRAWING": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "VERY ACTIVE IN THE CLASS BEFORE TEACHER EXPLAINS HIS TRYING TO DO THE WORK"
+          },
+          {
+            "week": 2,
+            "score": 65,
+            "feedback": "SHOWING VARIATION IN COLOURING"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SYED EZANULLAH",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 95,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,TELUGU,HINDI&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN THE CLASS "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD NEED MORE CONCENTRATION"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SYED FURQAN QUADRI",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 91,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NORMAL PARTICIPATION IN GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "JUST ATTENDING THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEED TO CONCENTRATE MORE ON HIS WORK"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "VIKRAM KUMAR",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 83,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,SOCIAL&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "NEUTRAL INTEREST"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN THE CLASS "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "AB"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "BANDARI DIVYA BAI",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 67,
+            "feedback": "SHOWED AVERAGE CONSISTENCY IN ALL SUBJECTS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NORMAL PARTICIPATION IN GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "VERY ACTIVE IN THE CLASS VERY FAST IN COMPLEATING HER WORK"
+          },
+          {
+            "week": 2,
+            "score": 75,
+            "feedback": "SMOOTH FINISHING PERFECT WORK"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "BOYA JOSHNA",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 98,
+            "feedback": "SHOWED CONSISTENCY IN MATH&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NORMAL PARTICIPATION IN GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "NOT SHOWING ANY INTEREST"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "B GAURI NANDANA",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 96,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "LESS PARTICIPATION IN GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ANSWERING ACTIVELY IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN THE CLASS "
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "NEED TO CONCENTRATE"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "CHAKALI JASHWITHA",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 90,
+            "feedback": "SHOWED CONSISTENCY IN SCIENCE&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEED TO FOCUS  ON HER WORK "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "TRYING TO COLOUR WITH FRIENDS HELP"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "DOING GOOD "
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "KABILI SRAVANI",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 79,
+            "feedback": "SHOWED CONSISTENCY IN MATHS&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "VERY MUCH INTERESTED IN TYPING"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "VERY ACTIVE IN THE CLASS TRYING FINISH THE WORK BEFORE TEACHER ASSINED"
+          },
+          {
+            "week": 2,
+            "score": 75,
+            "feedback": "ACTIVE  PARTICIPATION,GOOD IN COLOURING"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "MANGALI TANUSHA",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 68,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,TELUGU&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN THE CLASS "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEED TO FOCUS  ON HER WORK "
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "NEED TO CONCENTRATE "
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "PATTAN FAIQAH AZMIN",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 95,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,HINDI&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NORMAL PARTICIPATION IN GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "INTERESTED IN TYPING"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD "
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "AB"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SHAIK RIDA MEHRIN",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 82,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,ENGLISH&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NORMAL PARTICIPATION IN GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "VERY ACTIVE PARTIPICIPATION IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "GOOD IN COLOURING DOING WELL IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": 65,
+            "feedback": "GOOD OBSERVATION SKILLS"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SAMUZAI HAJIRA EMAN",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 95,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,SOCIAL&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "EXPLORING NEW THINGS LIKE SHORT CUT KEYS ON KEYBOARD"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "ACTIVE PARTICIPATION IN THE CLASS "
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "NEED TO BE MORTIVATED"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SYEDA RUQAYYA RUHAIL",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 97,
+            "feedback": "SHOWED CONSISTENCY IN MATHS,SCIENCE,SOCIAL&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 75,
+            "feedback": "SHOWING GOOD INTEREST WORTH ENCOURAGING"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NEED TO FOCUS  ON HER WORK "
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "AVERAGE PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "YARKULA MANALI",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 67,
+            "feedback": "SHOWED AVERAGE CONSISTENCY IN ALL SUBJECTS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": null,
+            "feedback": "ABSENT"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 25,
+            "feedback": "NOT SERIOUS IN THE CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "SHOWING INTEREST NEED MORE PRACTICE"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD "
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "ACTIVE  PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  },
+  {
+    "name": "SHAIK FARAAZ",
+    "categories": {
+      "Academics": {
+        "weeks": [
+          {
+            "week": 3,
+            "score": 82,
+            "feedback": "SHOWED CONSISTENCY IN MATHS&IMPROVEMENT IN OTHERS"
+          }
+        ]
+      },
+      "Games": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 70,
+            "feedback": "GOOD IN RECREATION GAMES"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 65,
+            "feedback": "GOOD IN RECREATION GAMES"
+          }
+        ]
+      },
+      "Computers": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "NORMAL PARTICIPATION IN CLASS"
+          },
+          {
+            "week": 2,
+            "score": null,
+            "feedback": "NO CLASS DUE TO HOLIDAY"
+          },
+          {
+            "week": 3,
+            "score": 50,
+            "feedback": "AVARAGE PARTCIPATION"
+          }
+        ]
+      },
+      "Drawing": {
+        "weeks": [
+          {
+            "week": 1,
+            "score": 50,
+            "feedback": "DOING GOOD IN COLOURING AND SHADING"
+          },
+          {
+            "week": 2,
+            "score": 50,
+            "feedback": "ACTIVE  PARTICIPATION"
+          },
+          {
+            "week": 3,
+            "score": null,
+            "feedback": "CLASS CANCALED"
+          }
+        ]
+      },
+      "Others": {
+        "weeks": []
+      }
+    }
+  }
+]
